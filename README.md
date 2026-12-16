@@ -56,7 +56,6 @@
 * 💰 Launched **Invoice Liquidity**, a full-stack invoice-financing platform (React + Express + MongoDB), live on Render
 * 🛡️ Built **ReturnGuard Agent** for the **Razorpay AI Buildathon 2026**: an AI risk manager that scores orders and acts on them
 * 🧪 Shipped **Polymer Tg Predictor**: an XGBoost + GNN ensemble with conformal uncertainty, plus PINN/DeepONet diffusion models
-* 🪸 Deployed a **Coral Bleaching Detector** (deep learning + Grad-CAM) and an **AI Supply Chain Optimizer** for quick-commerce demand
 
 ---
 
@@ -116,16 +115,6 @@ A crypto tracking platform with live market data, aggregated news feeds, and per
 **Tech Stack:** Node.js • Express • APIs • JavaScript
 
 🔗 [View Project](https://github.com/CherryRambler/Crypto-Atlas)
-
-</td>
-<td width="50%">
-
-### 🌍 GeoPulse
-An interactive geographic data visualization and exploration platform designed for mapping and analytics.
-
-**Tech Stack:** JavaScript • APIs • Data Visualization
-
-🔗 [View Project](https://github.com/CherryRambler/GeoPulse)
 
 </td>
 </tr>
